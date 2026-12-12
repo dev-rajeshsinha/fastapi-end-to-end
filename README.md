@@ -67,6 +67,14 @@ The entry point is registered as `fastapi-end-to-end`:
 uv run fastapi-end-to-end
 ```
 
+Start the FastAPI development server with:
+
+```bash
+uv run fastapi dev
+```
+
+The server runs at <http://127.0.0.1:8000>. Interactive API documentation is available at <http://127.0.0.1:8000/docs>.
+
 <details>
 <summary>Expected output</summary>
 
