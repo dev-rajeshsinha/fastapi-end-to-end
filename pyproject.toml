@@ -1,0 +1,17 @@
+[project]
+name = "fastapi-end-to-end"
+version = "0.1.0"
+description = "Hands-on FastAPI practice repository tracking versioned progress from core fundamentals to production-ready, end-to-end REST APIs."
+readme = "README.md"
+authors = [
+    { name = "Rajesh Sinha", email = "rajeshsinha97@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+fastapi-end-to-end = "fastapi_end_to_end:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
